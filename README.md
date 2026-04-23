@@ -14,7 +14,6 @@ I specialize in building backend systems and deploying them to production on clo
 **Production Trading Infrastructure**
 - Deployed algorithmic trading bots on Google Cloud with 24/7 uptime
 - Real money, real stakes - systems generate consistent income
-- Learned production reliability the hard way (survived failures, rebuilt stronger)
 
 ### Tech Stack
 
